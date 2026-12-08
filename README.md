@@ -1,92 +1,49 @@
-<!-- Header Section -->
-<h1 align="center">Heya, I'm <span style="color:#B22222;"><b>Swappy a.k.a Swapnil Gupta !!</b></span> </h1>
-<h3 align="center">A Curious Engineer Exploring Coding & Innovation ⚙️</h3>
+<h1 align="center">Hey, I'm Swapnil (Swappy) 👋</h1>
+<p align="center"><b>CSE @ RV College of Engineering, Bengaluru · 3rd year</b><br>
+I build things end to end: algorithms, ML, Linux systems and the apps on top of them.</p>
 
 ---
 
-<!-- Journey Section -->
-### 🚀 The Journey So Far:
-A passionate coder **grinding through the CSE core quest 🚀**, diving deep into **C++, DSA, and software development**. The ultimate goal? **Mastering problem-solving, building impactful projects, and exploring startups.**
+### 🔨 What I've built
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[ComputeMint](https://computemint.online)** | Student GPU compute service I run in production: students submit training/transcription jobs that run in locked-down rootless containers on my RTX 5090 eGPU | Python · Postgres · Podman · Cloudflare |
+| **Nova** | Fully local voice assistant: remembers you between conversations, sets spoken reminders and can act on the machine; nothing leaves the laptop | Python · Ollama · faster-whisper · Kokoro TTS |
+| **MeshForge / Studio** | Local-AI 3D pipeline: photos or an idea → mesh → edit by instruction → validate → 3D print / render | Python · Hunyuan3D · Blender |
+| **Manufacturing QC with ML** | Predicts lens quality from 13 process inputs, explains it with SHAP and suggests better machine settings; validated on SECOM. IEEE-style paper + Streamlit app | scikit-learn · XGBoost · SHAP · Streamlit |
+| **MatchLife** | Organ donor–recipient matching as max-flow (Ford–Fulkerson / Edmonds–Karp). Beats greedy by up to 38 % on sparse pools; checked against brute force on all 512 3×3 graphs | Python · algorithms |
+| **AquaSat** (team) | Lake-pollution monitoring for Bengaluru lakes from Sentinel-2 satellite images, with an offline labelling dashboard | Python · STAC · JS |
+| **GNOME Shell extension** | My own Quick Settings tiles: Pomodoro, now-playing, GPU power modes, VPN, window layouts over D-Bus | GJS · D-Bus |
+| **Linux system tools** | SSD write/temperature guard, per-pin current guard for the eGPU, auto-mute for Spotify ads | Bash · Python |
 
 ---
 
-<!-- About Me Section -->
-### 📝 About Me:
-- 🎓 **Third-year BTech CSE Core student at RVCE.**  
-- 💻 **Passionate about coding, currently deep into C++ & DSA.**  
-- 🚀 **Developed multiple JavaScript games like Angry Birds, Flappy Bird ,crome dino run & Many More.**  
-- 🛠️ **Built a project on Dyson Sphere with my team (more on LinkedIn).**  
-- ✨ **Aspiring web developer, problem solver & future entrepreneur.**  
-- ☀️ **Stargazer, Rain Lover, and Deep Thinker.**  
-
----
-
-<!-- Tech Stack Section -->
-### 🛠️ Tech Stack:
-#### 💻 Programming & Development:
+### 🛠️ Tools I use
 <p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
-</p>
-
-#### ⚙️ Tools & Platforms:
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 </p>
+
+### 📚 Right now
+- Advanced Algorithms, DBMS, AI/ML and Theory of Computation this semester
+- Getting AquaSat ready for the Sustain-a-thon (17–18 Dec)
+
+### 📫 Reach me
+Open an issue on any repo, or find me on LinkedIn.
 
 ---
 
-<!-- GitHub Stats Section -->
-### 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Swappy-cmd&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swappy-cmd&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swappy-cmd&langs_count=6&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
----
-<!-- Animated Snake Section -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Swappy-cmd/Swappy-cmd/blob/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Swappy-cmd/Swappy-cmd/blob/output/github-snake.svg"/> 
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Swappy-cmd/Swappy-cmd/blob/output/github-snake.svg"/>
     <img alt="github-snake" src="https://github.com/Swappy-cmd/Swappy-cmd/blob/output/github-snake-dark.svg">
   </picture>
 </div>
-
----
-
-<!-- Design & Creativity Section -->
-#### 🎨 Design & Creativity:
-<p align="left">
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white">
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white">
-  <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white">
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white">
-</p>
-
----
-
-<!-- Future Goals Section -->
-### 🚀 Future Goals:
-- 🌐 **Web Development & Full-Stack Projects**
-- 🔫 **Sharpen Competitive Coding & Participate in Hackathons**
-- 💎 **Explore Startups & Entrepreneurship**
-
----
-
-<!-- Fun Fact Section -->
-### 🚀 Fun Fact:
-> **"Some people see problems. I see future innovations."**
-
----
-
-🌟 _"Great minds think alike, but the greatest minds think ahead."_

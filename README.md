@@ -12,7 +12,6 @@ I build things end to end: algorithms, ML, Linux systems and the apps on top of 
 | **Nova** | Fully local voice assistant: remembers you between conversations, sets spoken reminders and can act on the machine; nothing leaves the laptop | Python · Ollama · faster-whisper · Kokoro TTS |
 | **MeshForge / Studio** | Local-AI 3D pipeline: photos or an idea → mesh → edit by instruction → validate → 3D print / render | Python · Hunyuan3D · Blender |
 | **Manufacturing QC with ML** | Predicts lens quality from 13 process inputs, explains it with SHAP and suggests better machine settings; validated on SECOM. IEEE-style paper + Streamlit app | scikit-learn · XGBoost · SHAP · Streamlit |
-| **MatchLife** | Organ donor–recipient matching as max-flow (Ford–Fulkerson / Edmonds–Karp). Beats greedy by up to 38 % on sparse pools; checked against brute force on all 512 3×3 graphs | Python · algorithms |
 | **AquaSat** (team lead, 5 people) | Lake-pollution monitoring for 8 Bengaluru lakes from Sentinel-2 satellite images, with an offline labelling dashboard. I formed the team and built the prototype | Python · STAC · JS |
 | **GNOME Shell extension** | My own Quick Settings tiles: Pomodoro, now-playing, GPU power modes, VPN, window layouts over D-Bus | GJS · D-Bus |
 | **Linux system tools** | SSD write/temperature guard, per-pin current guard for the eGPU, auto-mute for Spotify ads | Bash · Python |

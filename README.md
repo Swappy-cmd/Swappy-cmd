@@ -8,7 +8,7 @@ I build things end to end: algorithms, ML, Linux systems and the apps on top of 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[ComputeMint](https://computemint.online)** | My RTX 5090, shared from my laptop: training and transcription jobs run in locked-down containers with no internet. A small beta, tried by classmates. I planned, tested and run it; AI wrote a lot of the code | Python · Postgres · Podman · Cloudflare |
+| **[ComputeMint](https://computemint.online)** | My RTX 5090, shared from my laptop: training and transcription jobs run in locked-down containers with no internet. A small beta. I planned, tested and run it; AI wrote a lot of the code | Python · Postgres · Podman · Cloudflare |
 | **[Nova](https://github.com/Swappy-cmd/nova)** | Voice assistant whose speech and language models run on my laptop: remembers things, sets reminders, can use the computer. Web search and the home camera do go online. Parked for now; built with a lot of AI help | Python · Ollama · faster-whisper · Kokoro TTS |
 | **MeshForge / Studio** | Local-AI 3D pipeline: photos or an idea → mesh → edit by instruction → validate → 3D print / render | Python · Hunyuan3D · Blender |
 | **GNOME Shell extension** | My own Quick Settings tiles: Pomodoro, now-playing, GPU power modes, VPN, window layouts over D-Bus | GJS · D-Bus |

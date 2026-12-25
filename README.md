@@ -8,10 +8,9 @@ I build things end to end: algorithms, ML, Linux systems and the apps on top of 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[ComputeMint](https://computemint.online)** | Student GPU compute service I run in production: students submit training/transcription jobs that run in locked-down rootless containers on my RTX 5090 eGPU | Python · Postgres · Podman · Cloudflare |
-| **Nova** | Fully local voice assistant: remembers you between conversations, sets spoken reminders and can act on the machine; nothing leaves the laptop | Python · Ollama · faster-whisper · Kokoro TTS |
+| **[ComputeMint](https://computemint.online)** | My RTX 5090, shared from my laptop: training and transcription jobs run in locked-down containers with no internet. A small beta, tried by classmates. I planned, tested and run it; AI wrote a lot of the code | Python · Postgres · Podman · Cloudflare |
+| **[Nova](https://github.com/Swappy-cmd/nova)** | Voice assistant whose speech and language models run on my laptop: remembers things, sets reminders, can use the computer. Web search and the home camera do go online. Parked for now; built with a lot of AI help | Python · Ollama · faster-whisper · Kokoro TTS |
 | **MeshForge / Studio** | Local-AI 3D pipeline: photos or an idea → mesh → edit by instruction → validate → 3D print / render | Python · Hunyuan3D · Blender |
-| **Manufacturing QC with ML** | Predicts lens quality from 13 process inputs, explains it with SHAP and suggests better machine settings; validated on SECOM. IEEE-style paper + Streamlit app | scikit-learn · XGBoost · SHAP · Streamlit |
 | **GNOME Shell extension** | My own Quick Settings tiles: Pomodoro, now-playing, GPU power modes, VPN, window layouts over D-Bus | GJS · D-Bus |
 | **Linux system tools** | SSD write/temperature guard, per-pin current guard for the eGPU, auto-mute for Spotify ads | Bash · Python |
 
